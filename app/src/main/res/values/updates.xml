@@ -1,0 +1,13 @@
+<resources>
+    <string name="update_check">Check for updates</string>
+    <string name="update_checking">Checking GitHub…</string>
+    <string name="update_current">You have the latest release.</string>
+    <string name="update_new">Update available</string>
+    <string name="update_ahead">This version is newer than the latest public release.</string>
+    <string name="update_unpublished">No public release is available yet. The repository may be private.</string>
+    <string name="update_unknown">The release tag could not be compared. Review it on GitHub.</string>
+    <string name="update_busy">GitHub is limiting requests. Try again later.</string>
+    <string name="update_error">Could not check for updates. Check your connection and try again.</string>
+    <string name="update_view">View release on GitHub</string>
+    <string name="no_browser">No app can open this link.</string>
+</resources>

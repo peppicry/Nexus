@@ -1,0 +1,30 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/shell" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="10dp" android:gravity="center_vertical"
+    android:background="@drawable/widget_shape">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="horizontal">
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/brand"
+            android:contentDescription="@string/pin_title"/>
+        <TextView android:id="@+id/title" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:layout_marginStart="7dp" android:text="@string/pin_title" android:textColor="#9FDEFF"
+            android:textStyle="bold" android:textSize="14sp"/>
+    </LinearLayout>
+    <TextView android:id="@+id/metrics" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" android:textStyle="bold" android:textSize="17sp" android:textColor="#FFFFFF"/>
+    <LinearLayout android:id="@+id/secondary" android:orientation="horizontal"
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp">
+        <TextView android:id="@+id/left" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:textColor="#FFFFFF" android:textSize="12sp"/>
+        <TextView android:id="@+id/right" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+            android:paddingStart="4dp" android:paddingEnd="0dp" android:textColor="#FFFFFF" android:textSize="12sp"/>
+    </LinearLayout>
+    <ImageView android:id="@+id/spark" android:layout_width="match_parent" android:layout_height="38dp"
+        android:contentDescription="@string/include_plot" android:scaleType="fitXY" android:visibility="gone"/>
+    <TextView android:id="@+id/time" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" android:textSize="11sp" android:textColor="#BDCEE5"/>
+    <Button android:id="@+id/control" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="7dp" android:minHeight="48dp" android:textAllCaps="false"
+        android:padding="6dp" android:background="@drawable/widget_action" android:textColor="#0A1E3B" android:textStyle="bold"
+        android:visibility="gone" android:text="@string/start" />
+</LinearLayout>

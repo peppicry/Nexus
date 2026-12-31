@@ -1,0 +1,13 @@
+<resources>
+    <string name="update_check">Verificar atualizações</string>
+    <string name="update_checking">Consultando o GitHub…</string>
+    <string name="update_current">Você está usando a versão mais recente.</string>
+    <string name="update_new">Atualização disponível</string>
+    <string name="update_ahead">Sua versão é mais recente que a última publicação.</string>
+    <string name="update_unpublished">Nenhuma versão pública disponível. O repositório pode estar privado.</string>
+    <string name="update_unknown">Não foi possível comparar a versão publicada. Confira no GitHub.</string>
+    <string name="update_busy">Limite de consultas do GitHub atingido. Tente mais tarde.</string>
+    <string name="update_error">Não foi possível verificar as atualizações. Confira sua conexão e tente novamente.</string>
+    <string name="update_view">Ver versão no GitHub</string>
+    <string name="no_browser">Nenhum aplicativo disponível para abrir o link.</string>
+</resources>

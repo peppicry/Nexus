@@ -1,0 +1,20 @@
+.gradle/
+.idea/
+.codex-attachments/
+/entrega/
+*.apk
+*.aab
+.kotlin/
+local.properties
+**/build/
+.work/
+*.iml
+*.jks
+*.keystore
+*.log
+
+# Capturas de laboratório anteriores à primeira beta pública
+docs/telas/020-*.png
+docs/telas/monitor.png
+docs/telas/grafico.png
+docs/telas/comparacao.png

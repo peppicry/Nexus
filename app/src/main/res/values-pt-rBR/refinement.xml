@@ -1,0 +1,18 @@
+<resources>
+    <string name="search_short">Buscar</string>
+    <string name="floating_short">Flutuante</string>
+    <string name="clear_filters">Limpar filtros</string>
+    <string name="clear_search">Limpar busca</string>
+    <string name="empty_title">Histórico vazio</string>
+    <string name="connection_details">Detalhes da conexão</string>
+    <string name="visual_settings">Aparência</string>
+    <string name="placement">Posição e tamanho</string>
+    <string name="sounds_time">Sons e horários</string>
+    <string name="selection">Seleção</string>
+    <string name="view_results">Ver resultados</string>
+    <string name="readings">Métricas</string>
+    <string name="test_settings">Configuração do teste</string>
+    <string name="show_more">Mostrar mais</string>
+    <string name="show_less">Mostrar menos</string>
+    <string name="show_filters">Mostrar filtros</string>
+</resources>

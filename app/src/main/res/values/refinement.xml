@@ -1,0 +1,18 @@
+<resources>
+    <string name="search_short">Search</string>
+    <string name="floating_short">Overlay</string>
+    <string name="clear_filters">Clear filters</string>
+    <string name="clear_search">Clear search</string>
+    <string name="empty_title">No sessions yet</string>
+    <string name="connection_details">Connection details</string>
+    <string name="visual_settings">Visual settings</string>
+    <string name="placement">Position and size</string>
+    <string name="sounds_time">Sounds and schedule</string>
+    <string name="selection">Selected</string>
+    <string name="view_results">View results</string>
+    <string name="readings">Metrics</string>
+    <string name="test_settings">Test settings</string>
+    <string name="show_more">Show more</string>
+    <string name="show_less">Show less</string>
+    <string name="show_filters">Show filters</string>
+</resources>
